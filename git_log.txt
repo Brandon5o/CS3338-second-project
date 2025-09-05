@@ -1,0 +1,35 @@
+commit b6900bef58c001712e7728e2b7801582ed2f8220
+Author: Brandon5o <brandonpolanco@gmail.com>
+Date:   Thu Sep 4 19:06:20 2025 -0700
+
+    Fixed merge conflic
+
+commit bcfbe794f8bd27f3da9454ce6639776a8d178f2d
+Author: Brandon5o <brandonpolanco@gmail.com>
+Date:   Thu Sep 4 18:57:30 2025 -0700
+
+    Added my favorite movie
+
+commit 0331f036d5e7e6548ddd2e62152e804eef32a902
+Author: Brandon5o <brandonpolanco@gmail.com>
+Date:   Thu Sep 4 18:55:41 2025 -0700
+
+    Added my favorite food
+
+commit 10c222b71a48b9805a6d82729fe05e2a32eef007
+Author: Brandon5o <brandonpolanco@gmail.com>
+Date:   Thu Sep 4 18:49:42 2025 -0700
+
+    Commited README
+
+commit bbcaba033cb69dacd9c376a6828dc44a5e84c5d4
+Author: Brandon5o <brandonpolanco@gmail.com>
+Date:   Thu Sep 4 18:37:06 2025 -0700
+
+    Filled out the blank in the html file.
+
+commit 1d2bfc0c7ca5c63bb12bd6add9fed720c852ae70
+Author: JValenzuela1 <74166160+JValenzuela1@users.noreply.github.com>
+Date:   Wed Aug 28 01:13:39 2024 -0700
+
+    Added index.html
